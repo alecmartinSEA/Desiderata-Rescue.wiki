@@ -1,6 +1,8 @@
 
 # Desiderata Rescue Client Staging Area
+
 ##client info
+
 Name: Kadee Gray
 Organization: Desiderata Rescue
 Email: kadee_irene@msn.com
