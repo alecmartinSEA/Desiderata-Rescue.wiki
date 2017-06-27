@@ -53,6 +53,6 @@ Week Seven (08/08 – 08/12):
 Lab: Both Designers & Developers should work on WordPress integration of Final Websites.
 
 Finals Week (08/15 – 08/19): 
-Handoff
+Hand off
 
  
