@@ -29,7 +29,7 @@ email: nataliewang919@gmail.com
 
 ***
 
-** Schedule & Deliverables
+## Schedule & Deliverables
 
 Week One (06/27 – 07/01):
 Due: Client Interview, Client Staging Area & Development Staging Server
