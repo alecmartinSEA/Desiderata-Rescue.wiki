@@ -1,14 +1,14 @@
 
 # Desiderata Rescue Client Staging Area
 
-##client info
+## client info
 
 Name: Kadee Gray
 Organization: Desiderata Rescue
 Email: kadee_irene@msn.com
 Phone: 5099618301
 
-##team member info
+## team member info
 
 ***
 
@@ -29,7 +29,7 @@ email: nataliewang919@gmail.com
 
 ***
 
-**Schedule & Deliverables
+** Schedule & Deliverables
 
 Week One (06/27 – 07/01):
 Due: Client Interview, Client Staging Area & Development Staging Server
