@@ -3,9 +3,9 @@
 
 ## client info
 
-Name: Kadee Gray
-Organization: Desiderata Rescue
-Email: kadee_irene@msn.com
+Name: Kadee Gray  
+Organization: Desiderata Rescue  
+Email: kadee_irene@msn.com  
 Phone: 5099618301
 
 ## team member info
