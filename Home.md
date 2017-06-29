@@ -37,24 +37,30 @@ Week One (06/27 – 07/01):
 * [Staging Server](http://han0919.com/desideratarescue/wordpress/)
 
 Week Two (07/04 – 07/08):
-Due: Project Proposal & Project Schedule
+* Project Proposal 
+* Project Schedule
 
 Week Three (07/11 – 07/15):
-Due: Information Architecture & Set Up WordPress & GitHub"
+* Information Architecture 
+* Set Up WordPress & GitHub
 
 Week Four (07/18 – 07/22):
-Due: Content Layout (Wireframes) & Create WordPress Content & Menu System
+* Content Layout (Wireframes)  
+* Create WordPress Content & Menu System
 
 Week Five (07/25 – 07/29):
-Due: Visual Design Studies & WordPress Prototype Theme Creation
+* Visual Design Studies 
+* WordPress Prototype Theme Creation
 
 Week Six (08/01- 08/05):
-Due: Design Specifications & Visual Assets & Visual Design Implementation & Development
+* Design Specifications 
+* Visual Assets  
+* Visual Design Implementation & Development
 
 Week Seven (08/08 – 08/12):
-Lab: Both Designers & Developers should work on WordPress integration of Final Websites.
+Both Designers & Developers should work on WordPress integration of Final Websites.
 
 Finals Week (08/15 – 08/19): 
-Hand off
+Handoff
 
  
