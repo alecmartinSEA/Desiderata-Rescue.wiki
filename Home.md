@@ -32,9 +32,9 @@ email: nataliewang919@gmail.com
 ## Schedule & Deliverables
 
 Week One (06/27 – 07/01):
-[Client Interview](https://docs.google.com/document/d/1f2TNWDFGQp2_Exs7QPbP_9F0v79B0ARICPDWimcV2P0/edit#)
-Client Staging Area & Development 
-Staging Server
+* [Client Interview](https://docs.google.com/document/d/1f2TNWDFGQp2_Exs7QPbP_9F0v79B0ARICPDWimcV2P0/edit#)
+* [https://github.com/alecmartinSEA/Desiderata-Rescue/wiki](Client Staging Area & Development)
+* Staging Server
 
 Week Two (07/04 – 07/08):
 Due: Project Proposal & Project Schedule
