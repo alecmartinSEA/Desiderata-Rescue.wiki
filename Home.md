@@ -38,7 +38,7 @@ Week One (06/27 – 07/01):
 
 Week Two (07/04 – 07/08):
 * Project Proposal 
-* Project Schedule
+* [Project Schedule](https://docs.google.com/document/d/1j_EOiF1Efsfi07ss5NMRZLFH_fYE4AQfuFjzh2cbYRI/edit?usp=sharing)
 
 Week Three (07/11 – 07/15):
 * Information Architecture 
