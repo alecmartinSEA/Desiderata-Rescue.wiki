@@ -37,7 +37,7 @@ Week One (06/27 – 07/01):
 * [Staging Server](http://han0919.com/desideratarescue/wordpress/)
 
 Week Two (07/04 – 07/08):
-* Project Proposal 
+* [Project Proposal] (https://docs.google.com/document/d/16vZQc-Kh9OfL6z26vGa25GVfsjQo068fxERDPnj23xY/edit?usp=sharing) 
 * [Project Schedule](https://docs.google.com/document/d/1j_EOiF1Efsfi07ss5NMRZLFH_fYE4AQfuFjzh2cbYRI/edit?usp=sharing)
 
 Week Three (07/11 – 07/15):
