@@ -31,36 +31,36 @@ email: nataliewang919@gmail.com
 
 ## Schedule & Deliverables
 
-Week One (06/27 – 07/01):
+Week One (06/27 – 6/30):
 * [Client Interview](https://docs.google.com/document/d/1f2TNWDFGQp2_Exs7QPbP_9F0v79B0ARICPDWimcV2P0/edit#)
 * [Client Staging Area & Development](https://github.com/alecmartinSEA/Desiderata-Rescue/wiki)
 * [Staging Server](http://han0919.com/desideratarescue/wordpress/)
 
-Week Two (07/04 – 07/08):
+Week Two (07/03 – 07/07):
 * [Project Proposal](https://docs.google.com/document/d/16vZQc-Kh9OfL6z26vGa25GVfsjQo068fxERDPnj23xY/edit?usp=sharing) 
 * [Project Schedule](https://docs.google.com/document/d/1j_EOiF1Efsfi07ss5NMRZLFH_fYE4AQfuFjzh2cbYRI/edit?usp=sharing)
 
-Week Three (07/11 – 07/15):
+Week Three (07/10 – 07/14):
 * Information Architecture 
 * Set Up WordPress & GitHub
 
-Week Four (07/18 – 07/22):
+Week Four (07/17 – 07/21):
 * Content Layout (Wireframes)  
 * Create WordPress Content & Menu System
 
-Week Five (07/25 – 07/29):
+Week Five (07/24 – 07/28):
 * Visual Design Studies 
 * WordPress Prototype Theme Creation
 
-Week Six (08/01- 08/05):
+Week Six (07/31- 08/04):
 * Design Specifications 
 * Visual Assets  
 * Visual Design Implementation & Development
 
-Week Seven (08/08 – 08/12):
+Week Seven (08/07 – 08/11):
 Both Designers & Developers should work on WordPress integration of Final Websites.
 
-Finals Week (08/15 – 08/19): 
+Finals Week (08/14 – 08/18): 
 Handoff
 
  
