@@ -41,8 +41,8 @@ Week Two (07/03 – 07/07):
 * [Project Schedule](https://docs.google.com/document/d/1j_EOiF1Efsfi07ss5NMRZLFH_fYE4AQfuFjzh2cbYRI/edit?usp=sharing)
 
 Week Three (07/10 – 07/14):
-* Information Architecture 
-* Set Up WordPress & GitHub
+* [Information Architecture](https://docs.google.com/document/d/1L2Yt6RL7UoI-dwYlxSE2lvm866vGfOLxPWsuOemw9ng/edit#) 
+* Set Up [WordPress](http://han0919.com/desideratarescue/wordpress/) & [GitHub](https://github.com/alecmartinSEA/Desiderata-Rescue)
 
 Week Four (07/17 – 07/21):
 * Content Layout (Wireframes)  
