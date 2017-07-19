@@ -45,7 +45,7 @@ Week Three (07/10 – 07/14):
 * Set Up [WordPress](http://han0919.com/desideratarescue/wordpress/) & [GitHub](https://github.com/alecmartinSEA/Desiderata-Rescue)
 
 Week Four (07/17 – 07/21):
-* [Content Layout (Wireframes)](https://document.li/49Vp)  
+* [Content Layout (Wireframes)](http://docdro.id/jO9Qtlh)  
 * Create WordPress Content & Menu System
 
 Week Five (07/24 – 07/28):
