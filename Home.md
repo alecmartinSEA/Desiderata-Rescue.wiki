@@ -18,7 +18,7 @@ email: kungskii88@gmail.com
 Liliane Haas (designer)
 email: lilihaas29@gmail.com
 
-Kayla Kang
+Kayla Kang (designer)
 email: SUNGA0191@gmail.com
 
 Alec Martin (developer)
@@ -46,7 +46,7 @@ Week Three (07/10 – 07/14):
 
 Week Four (07/17 – 07/21):
 * [Content Layout (Wireframes)](http://docdro.id/jO9Qtlh)  
-* Create WordPress Content & Menu System
+* [Create WordPress Content & Menu System](http://han0919.com/desideratarescue/wordpress/)
 
 Week Five (07/24 – 07/28):
 * Visual Design Studies 
