@@ -49,7 +49,7 @@ Week Four (07/17 – 07/21):
 * [Create WordPress Content & Menu System](http://han0919.com/desideratarescue/wordpress/)
 
 Week Five (07/24 – 07/28):
-* Visual Design Studies 
+* [Visual Design Studies](http://docdro.id/EWSKAlB) 
 * WordPress Prototype Theme Creation
 
 Week Six (07/31- 08/04):
