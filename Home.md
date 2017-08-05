@@ -54,7 +54,7 @@ Week Five (07/24 – 07/28):
 
 Week Six (07/31- 08/04):
 * [Design Specifications](http://docdro.id/yq8NQxX) 
-* [Visual Assets])https://docs.google.com/document/d/1XI0m2VDanqem5bYgHeo4U9fseOFD_0ghcqMgN9f3YAs/edit?usp=sharing)
+* [Visual Assets](https://docs.google.com/document/d/1XI0m2VDanqem5bYgHeo4U9fseOFD_0ghcqMgN9f3YAs/edit?usp=sharing)
 * Visual Design Implementation & Development
 
 Week Seven (08/07 – 08/11):
